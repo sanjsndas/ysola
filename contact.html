@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+  <title>Contact · Ysola Burger Meridian</title>
+  <meta name="description" content="Reach the Ysola Burger Meridian kitchen – tips, questions, or just to say hello.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #faf7f2;
+      font-family: 'Inter', sans-serif;
+      color: #1f1c18;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    .display {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      line-height: 1.05;
+    }
+    .heading-xl {
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      line-height: 1.1;
+    }
+    .heading-lg {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      line-height: 1.2;
+    }
+    .heading-md {
+      font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+      line-height: 1.25;
+    }
+    .heading-sm {
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+    .body-lg {
+      font-size: 1.2rem;
+      line-height: 1.7;
+    }
+    .body-sm {
+      font-size: 0.9rem;
+      color: #4d463e;
+    }
+    .text-muted {
+      color: #6b6259;
+    }
+    .uppercase {
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+    :root {
+      --primary: #b45f3a;
+      --primary-light: #d9b89a;
+      --secondary: #3d2c1e;
+      --accent: #bb7b4b;
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #1f1c18;
+      --muted: #6b6259;
+      --border: #e4dbd0;
+      --shadow: 0 12px 30px rgba(0,0,0,0.03), 0 4px 8px rgba(0,0,0,0.02);
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .nav-header {
+      padding: 24px 0 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(250, 247, 242, 0.88);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+    .logo {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .logo span {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--primary);
+      letter-spacing: 0.1em;
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 32px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      align-items: center;
+    }
+    .nav-links a {
+      border-bottom: 1px solid transparent;
+      transition: border 0.2s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--primary);
+    }
+    .search-icon {
+      background: var(--surface);
+      border-radius: 40px;
+      padding: 6px 16px 6px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+      border: 1px solid var(--border);
+    }
+    .search-icon input {
+      border: none;
+      background: transparent;
+      font-size: 0.9rem;
+      padding: 6px 0;
+      width: 120px;
+      outline: none;
+    }
+    .search-icon input::placeholder {
+      color: #b1a69b;
+    }
+    .btn-outline {
+      border: 1px solid var(--primary);
+      background: transparent;
+      padding: 8px 24px;
+      border-radius: 40px;
+      font-weight: 500;
+      transition: 0.1s;
+      display: inline-block;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+    .btn-primary {
+      background: var(--primary);
+      border: 1px solid var(--primary);
+      color: white;
+      padding: 10px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: 0.1s;
+      display: inline-block;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+    }
+    .btn-primary:hover {
+      background: #9e4f2e;
+      border-color: #9e4f2e;
+    }
+    .footer {
+      margin-top: 64px;
+      border-top: 1px solid var(--border);
+      padding: 48px 0 32px;
+      background: #f4efe8;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+    @media (max-width: 720px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 460px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    .footer-grid h4 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+    }
+    .footer-grid ul {
+      list-style: none;
+    }
+    .footer-grid li {
+      margin: 8px 0;
+      font-size: 0.9rem;
+    }
+    .footer-bottom {
+      margin-top: 40px;
+      border-top: 1px solid #d6cdc0;
+      padding-top: 24px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .footer-bottom a { margin-left: 24px; }
+    .contact-hero {
+      margin: 40px 0 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 40px 48px;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 720px) {
+      .contact-hero { grid-template-columns: 1fr; padding: 28px 20px; }
+    }
+    .contact-hero h1 {
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      line-height: 1.1;
+    }
+    .contact-hero .lead {
+      font-size: 1.15rem;
+      color: #3d362e;
+      margin: 12px 0 20px;
+    }
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .contact-detail .item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid #ede6dc;
+      padding-bottom: 14px;
+    }
+    .contact-detail .item:last-child {
+      border-bottom: none;
+    }
+    .contact-detail .icon {
+      font-size: 1.8rem;
+      width: 48px;
+      text-align: center;
+      color: var(--primary);
+    }
+    .contact-form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 40px 48px;
+      margin: 24px 0 48px;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 560px) {
+      .contact-form { padding: 24px 18px; }
+    }
+    .contact-form label {
+      font-weight: 500;
+      font-size: 0.9rem;
+      display: block;
+      margin: 18px 0 4px;
+    }
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: #fcfaf7;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      border-radius: 4px;
+      transition: 0.15s;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus,
+    .contact-form select:focus {
+      border-color: var(--primary);
+      outline: none;
+      background: white;
+      box-shadow: 0 0 0 3px rgba(180, 95, 58, 0.08);
+    }
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 480px) {
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+    }
+    .contact-form .btn-primary {
+      margin-top: 12px;
+      border-radius: 40px;
+      padding: 12px 44px;
+    }
+    .chip {
+      background: var(--primary-light);
+      color: #2d1e14;
+      padding: 2px 14px;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      display: inline-block;
+    }
+    .map-placeholder {
+      background: #e4dbd0;
+      padding: 32px 24px;
+      text-align: center;
+      border-radius: 2px;
+      margin: 16px 0 0;
+      color: #3d362e;
+      font-size: 0.95rem;
+      border: 1px solid #d6cdc0;
+    }
+    @media (max-width: 560px) {
+      .nav-inner { flex-direction: column; align-items: stretch; }
+      .search-icon input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- navigation (same as main) -->
+  <header class="nav-header">
+    <div class="container nav-inner">
+      <div class="logo">Ysola <span>Burger Meridian</span></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" style="border-bottom-color: var(--primary);">Contact</a>
+        <a href="terms.html">Terms Of Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="categories.html">Categories</a>
+        <div class="search-icon">
+          <span style="opacity:0.6;">🔍</span>
+          <input type="text" placeholder="search burgers...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- contact hero -->
+    <div class="contact-hero">
+      <div>
+        <span class="chip">📬 open kitchen</span>
+        <h1>Contact the <br>Burger Almanac</h1>
+        <p class="lead">Have a tip, a recipe, a question, or just want to talk patty ratios? We’re all ears. Reach our editorial team and let’s cook up something good.</p>
+        <p style="font-size:0.95rem; color: var(--muted); margin-top: 8px;">We aim to reply within 24–48 hours. (Yes, even on weekends.)</p>
+      </div>
+      <div class="contact-detail">
+        <div class="item"><span class="icon">✉️</span><div><strong>Email</strong><br><span style="color: var(--primary);">hello@ysolaburger.com</span></div></div>
+        <div class="item"><span class="icon">📞</span><div><strong>Kitchen hotline</strong><br><span>+1 (555) 742‑8737</span><br><span style="font-size:0.8rem; color:var(--muted);">Mon–Fri, 10am – 6pm EST</span></div></div>
+        <div class="item"><span class="icon">📍</span><div><strong>Editorial headquarters</strong><br><span>42 Burger Lane, Meridian District<br>New York, NY 10001</span></div></div>
+        <div class="item"><span class="icon">🕊️</span><div><strong>Press & partnerships</strong><br><span>press@ysolaburger.com</span></div></div>
+      </div>
+    </div>
+
+    <!-- contact form -->
+    <div class="contact-form">
+      <h2 class="heading-md" style="margin-bottom: 4px;">Send us a message</h2>
+      <p style="color: var(--muted); margin-bottom: 20px;">We read every single note. (Seriously.)</p>
+      <form action="#" method="POST">
+        <div class="form-row">
+          <div>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Clara Ysola" required>
+          </div>
+          <div>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="clara@example.com" required>
+          </div>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Select a topic…</option>
+            <option>Recipe suggestion</option>
+            <option>Burger joint tip</option>
+            <option>Editorial question</option>
+            <option>Partnership / press</option>
+            <option>Feedback</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" placeholder="Tell us about your burger discovery, question, or note…"></textarea>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-top: 8px;">
+          <button type="submit" class="btn-primary">Send 🍔</button>
+          <span style="font-size:0.8rem; color: var(--muted);">or just <a href="#" style="text-decoration: underline; color: var(--primary);">drop us a line</a></span>
+        </div>
+        <p style="font-size:0.75rem; color: var(--muted); margin-top: 16px;">By sending, you agree to our <a href="#" style="text-decoration: underline;">Privacy Policy</a>. We never share your data.</p>
+      </form>
+    </div>
+
+    <!-- map / find us -->
+    <div style="margin: 16px 0 40px;">
+      <div class="map-placeholder">
+        <span style="font-size: 2.4rem; display: block; margin-bottom: 8px;">🗺️</span>
+        <strong>Find us at the Meridian</strong>
+        <p style="margin: 4px 0 0; font-size:0.9rem;">42 Burger Lane, New York, NY · <span style="color: var(--primary);">Open for tastings by appointment</span></p>
+        <div style="background: #d6cdc0; height: 80px; width: 100%; margin-top: 12px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #3d2c1e; font-size:0.9rem; border: 1px solid #c0b4a6;">📍 Ysola HQ · interactive map (coming soon)</div>
+      </div>
+    </div>
+
+    <!-- quick links (like about snippet but contact-oriented) -->
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:30px; margin: 0 0 48px;">
+      <div style="background:var(--surface); border:1px solid var(--border); padding:32px;">
+        <h3 class="heading-md">📖 Editorial policy</h3>
+        <p style="margin-top:12px;">We are an independent, ad‑free publication. Our only agenda: the perfect burger. Read about our sourcing, ethics, and review process.</p>
+        <a href="#" class="btn-outline" style="margin-top:16px;">Read policy</a>
+      </div>
+      <div style="background:var(--surface); border:1px solid var(--border); padding:32px;">
+        <h3 class="heading-md">🍔 Submit a burger</h3>
+        <p style="margin-top:12px;">Know a hidden gem or a legendary patty? We’re always looking for new regional heroes. Tell us about it – we might feature it in the Atlas.</p>
+        <a href="#" class="btn-outline" style="margin-top:16px;">Submit tip</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer (same as main) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Ysola Burger Meridian</h4><p style="font-size:0.9rem; max-width:280px;">The burger atlas since 2026. Independent, obsessive, and always hungry.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="#">Atlas</a></li><li><a href="#">Recipes</a></li><li><a href="#">Regions</a></li><li><a href="#">Essays</a></li></ul></div>
+        <div><h4>Resources</h4><ul><li><a href="#">FAQ</a></li><li><a href="#">Sitemap</a></li><li><a href="#">Resources</a></li><li><a href="#">Authors</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms & Conditions</a></li><li><a href="#">Cookie Policy</a></li><li><a href="#">Disclaimer</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Ysola Burger Meridian · All rights reserved</span>
+        <span><a href="#">Editorial Policy</a> <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

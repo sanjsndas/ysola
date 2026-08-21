@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5" />
+  <title>Privacy Policy · Ysola Burger Meridian</title>
+  <meta name="description" content="Privacy policy for Ysola Burger Meridian – how we handle your data with care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #faf7f2;
+      font-family: 'Inter', sans-serif;
+      color: #1f1c18;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    .display {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      line-height: 1.05;
+    }
+    .heading-xl {
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      line-height: 1.1;
+    }
+    .heading-lg {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      line-height: 1.2;
+    }
+    .heading-md {
+      font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+      line-height: 1.25;
+    }
+    .heading-sm {
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+    .body-lg {
+      font-size: 1.2rem;
+      line-height: 1.7;
+    }
+    .body-sm {
+      font-size: 0.9rem;
+      color: #4d463e;
+    }
+    .text-muted {
+      color: #6b6259;
+    }
+    .uppercase {
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+    :root {
+      --primary: #b45f3a;
+      --primary-light: #d9b89a;
+      --secondary: #3d2c1e;
+      --accent: #bb7b4b;
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #1f1c18;
+      --muted: #6b6259;
+      --border: #e4dbd0;
+      --shadow: 0 12px 30px rgba(0,0,0,0.03), 0 4px 8px rgba(0,0,0,0.02);
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .nav-header {
+      padding: 24px 0 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(250, 247, 242, 0.88);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+    .logo {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .logo span {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--primary);
+      letter-spacing: 0.1em;
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 32px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      align-items: center;
+    }
+    .nav-links a {
+      border-bottom: 1px solid transparent;
+      transition: border 0.2s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--primary);
+    }
+    .nav-links a.active {
+      border-bottom-color: var(--primary);
+    }
+    .search-icon {
+      background: var(--surface);
+      border-radius: 40px;
+      padding: 6px 16px 6px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+      border: 1px solid var(--border);
+    }
+    .search-icon input {
+      border: none;
+      background: transparent;
+      font-size: 0.9rem;
+      padding: 6px 0;
+      width: 120px;
+      outline: none;
+    }
+    .search-icon input::placeholder {
+      color: #b1a69b;
+    }
+    .btn-outline {
+      border: 1px solid var(--primary);
+      background: transparent;
+      padding: 8px 24px;
+      border-radius: 40px;
+      font-weight: 500;
+      transition: 0.1s;
+      display: inline-block;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+    .btn-primary {
+      background: var(--primary);
+      border: 1px solid var(--primary);
+      color: white;
+      padding: 10px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: 0.1s;
+      display: inline-block;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+    }
+    .btn-primary:hover {
+      background: #9e4f2e;
+      border-color: #9e4f2e;
+    }
+    .footer {
+      margin-top: 64px;
+      border-top: 1px solid var(--border);
+      padding: 48px 0 32px;
+      background: #f4efe8;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+    @media (max-width: 720px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 460px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    .footer-grid h4 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+    }
+    .footer-grid ul {
+      list-style: none;
+    }
+    .footer-grid li {
+      margin: 8px 0;
+      font-size: 0.9rem;
+    }
+    .footer-bottom {
+      margin-top: 40px;
+      border-top: 1px solid #d6cdc0;
+      padding-top: 24px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .footer-bottom a { margin-left: 24px; }
+
+    /* privacy page specific */
+    .privacy-hero {
+      margin: 40px 0 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 40px 48px;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 560px) {
+      .privacy-hero { padding: 28px 20px; }
+    }
+    .privacy-hero h1 {
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      line-height: 1.1;
+    }
+    .privacy-hero .lead {
+      font-size: 1.15rem;
+      color: #3d362e;
+      margin: 12px 0 4px;
+    }
+    .privacy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 32px 40px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 560px) {
+      .privacy-section { padding: 24px 18px; }
+    }
+    .privacy-section h2 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+    .privacy-section h3 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.4rem;
+      margin: 20px 0 8px;
+    }
+    .privacy-section p {
+      margin: 12px 0;
+    }
+    .privacy-section ul {
+      margin: 12px 0 12px 24px;
+    }
+    .privacy-section li {
+      margin: 6px 0;
+    }
+    .chip {
+      background: var(--primary-light);
+      color: #2d1e14;
+      padding: 2px 14px;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      display: inline-block;
+    }
+    @media (max-width: 560px) {
+      .nav-inner { flex-direction: column; align-items: stretch; }
+      .search-icon input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- navigation (same as main) -->
+  <header class="nav-header">
+    <div class="container nav-inner">
+      <div class="logo">Ysola <span>Burger Meridian</span></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms Of Privacy</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="categories.html">Categories</a>
+        <div class="search-icon">
+          <span style="opacity:0.6;">🔍</span>
+          <input type="text" placeholder="search burgers...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- privacy hero -->
+    <div class="privacy-hero">
+      <span class="chip">🔐 your data, our promise</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">At Ysola Burger Meridian, we treat your personal information the way we treat a good patty – with care, respect, and no unnecessary fillers. This policy explains what we collect, why we collect it, and how we protect it.</p>
+      <p style="font-size:0.9rem; color: var(--muted); margin-top: 8px;">Last updated: April 2026</p>
+    </div>
+
+    <!-- privacy content -->
+    <div class="privacy-section">
+      <h2>1. Information we collect</h2>
+      <p>We collect only the information that helps us serve you better and keep the burger conversation going. This includes:</p>
+      <ul>
+        <li><strong>Contact details</strong> – name, email address, and any message you send via our forms.</li>
+        <li><strong>Usage data</strong> – anonymized analytics about how you interact with our site (pages visited, time spent, etc.).</li>
+        <li><strong>Cookies</strong> – small data files that help us remember your preferences and improve your experience. See our <a href="cookies.html" style="text-decoration: underline; color: var(--primary);">Cookie Policy</a> for details.</li>
+      </ul>
+      <p>We do <strong>not</strong> collect sensitive personal data, financial information, or anything we don’t need. We also never sell or rent your data – ever.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>2. How we use your information</h2>
+      <p>Your data helps us:</p>
+      <ul>
+        <li>Respond to your questions, tips, and feedback.</li>
+        <li>Send you occasional updates if you’ve opted in (you can unsubscribe anytime).</li>
+        <li>Improve our content and site performance.</li>
+        <li>Protect against spam and abuse.</li>
+      </ul>
+      <p>We process your data only when we have a legitimate interest – like answering your message or making our site more useful. We never use your data for automated decision-making or profiling.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>3. Sharing your data</h2>
+      <p>We share your information only with trusted third parties that help us run this publication:</p>
+      <ul>
+        <li><strong>Email & form processors</strong> – to deliver your messages to our editorial team.</li>
+        <li><strong>Analytics providers</strong> – to understand site usage (anonymized, no personal identifiers).</li>
+      </ul>
+      <p>All our partners are GDPR and CCPA compliant. We never share your data for marketing or any unrelated purpose.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>4. Your rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> – request a copy of the data we hold about you.</li>
+        <li><strong>Rectify</strong> – correct any inaccurate or incomplete information.</li>
+        <li><strong>Erase</strong> – ask us to delete your personal data.</li>
+        <li><strong>Object</strong> – opt out of any non-essential processing.</li>
+      </ul>
+      <p>To exercise these rights, simply <a href="contact.html" style="text-decoration: underline; color: var(--primary);">contact us</a>. We’ll respond within 30 days.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>5. Data security</h2>
+      <p>We take security seriously. We use HTTPS encryption, regularly update our software, and limit access to personal data to only essential team members. While no system is 100% secure, we do everything we can to protect your information.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>6. Children’s privacy</h2>
+      <p>Ysola Burger Meridian is not intended for children under 13. We do not knowingly collect data from minors. If you believe a child has provided us with personal information, please let us know and we will delete it.</p>
+    </div>
+
+    <div class="privacy-section">
+      <h2>7. Changes to this policy</h2>
+      <p>We may update this policy occasionally to reflect changes in our practices or legal requirements. We’ll always post the latest version here with a new “last updated” date. If we make significant changes, we’ll notify you via a banner on our site.</p>
+    </div>
+
+    <div class="privacy-section" style="border-left: 4px solid var(--primary);">
+      <h2 style="margin-bottom: 0;">Still have questions?</h2>
+      <p style="margin-top: 8px;">We’re an open kitchen – just ask. Reach us at <strong style="color: var(--primary);">hello@ysolaburger.com</strong> or use our <a href="contact.html" style="text-decoration: underline; color: var(--primary);">contact form</a>.</p>
+    </div>
+
+    <!-- quick links (contextual) -->
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:30px; margin: 32px 0 48px;">
+      <div style="background:var(--surface); border:1px solid var(--border); padding:32px;">
+        <h3 class="heading-md">🍪 Cookies & tracking</h3>
+        <p style="margin-top:12px;">We use minimal, privacy-first cookies. Learn exactly what we store and how to manage your preferences.</p>
+        <a href="cookies.html" class="btn-outline" style="margin-top:16px;">Read cookie policy</a>
+      </div>
+      <div style="background:var(--surface); border:1px solid var(--border); padding:32px;">
+        <h3 class="heading-md">📄 Terms of use</h3>
+        <p style="margin-top:12px;">Our site is a burger-loving community. Read the fine print about content, contributions, and your rights.</p>
+        <a href="terms.html" class="btn-outline" style="margin-top:16px;">View terms</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer (same as main) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Ysola Burger Meridian</h4><p style="font-size:0.9rem; max-width:280px;">The burger atlas since 2026. Independent, obsessive, and always hungry.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="#">Atlas</a></li><li><a href="#">Recipes</a></li><li><a href="#">Regions</a></li><li><a href="#">Essays</a></li></ul></div>
+        <div><h4>Resources</h4><ul><li><a href="#">FAQ</a></li><li><a href="#">Sitemap</a></li><li><a href="#">Resources</a></li><li><a href="#">Authors</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms & Conditions</a></li><li><a href="cookies.html">Cookie Policy</a></li><li><a href="disclaimer.html">Disclaimer</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Ysola Burger Meridian · All rights reserved</span>
+        <span><a href="#">Editorial Policy</a> <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
